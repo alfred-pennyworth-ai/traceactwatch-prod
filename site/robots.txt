@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alfred-pennyworth-ai.github.io/traceactwatch-prod/sitemap.xml
