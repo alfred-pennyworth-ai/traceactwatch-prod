@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-30T19:29:26.884Z",
+  "generated_at": "2026-12-31T06:15:00.825Z",
   "sources": {
     "congress": {
       "status": "ok",
       "last_success_at": "2026-12-17T05:48:35.343Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     },
     "huggingface": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     },
     "openface": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     }
   },
   "orgs": {
     "Qwen": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     },
     "deepseek-ai": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     },
     "zai-org": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     },
     "THUDM": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     },
     "moonshotai": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     },
     "MiniMaxAI": {
       "status": "ok",
-      "last_success_at": "2026-12-30T19:29:26.884Z",
-      "last_attempt_at": "2026-12-30T19:29:26.884Z",
+      "last_success_at": "2026-12-31T06:15:00.825Z",
+      "last_attempt_at": "2026-12-31T06:15:00.825Z",
       "error": null
     }
   }
